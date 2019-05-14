@@ -1,6 +1,6 @@
-#springboot
-a journey to study springboot
- ##quickstart
+# springboot
+**a journey to study springboot**
+## quickstart
   ###create maven project 
     1.useing maven project using maven-archetype-quickstart 
     2.import parent project in pom file
