@@ -1,6 +1,6 @@
 # a journey to study springboot
 ![a journey to study springboot](https://repository-images.githubusercontent.com/185011206/4005dd00-7653-11e9-9cdb-e97ce9da0e2e)
-## quickstart
+## [quickstart](https://github.com/grandhappy/springboot/wiki/quickstart)
 ### create maven project 
   *how to create a simple springboot project?*
    1. using maven project using maven-archetype-quickstart
