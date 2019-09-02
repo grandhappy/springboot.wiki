@@ -24,3 +24,5 @@
   2. config mybatis-generator.xml to define db connection,tables,packages.
   3. double click mybatis-generator plugin.
   4. check our floder.
+
+  ![folder tree](https://github.com/grandhappy/springboot/blob/master/images/mybatis_1.png)
