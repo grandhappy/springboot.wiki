@@ -37,4 +37,5 @@
   
 ## [devtools](https://github.com/grandhappy/springboot/wiki/devtools)
 ## [jpa](https://github.com/grandhappy/springboot/wiki/jpa)
-## [Mybatis](https://github.com/grandhappy/springboot/wiki/Mybatis)
+## [mybatis](https://github.com/grandhappy/springboot/wiki/Mybatis)
+## [redis](https://github.com/grandhappy/springboot/wiki/redis)
