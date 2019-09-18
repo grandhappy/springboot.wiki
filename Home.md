@@ -39,3 +39,4 @@
 ## [jpa](https://github.com/grandhappy/springboot/wiki/jpa)
 ## [mybatis](https://github.com/grandhappy/springboot/wiki/Mybatis)
 ## [redis](https://github.com/grandhappy/springboot/wiki/redis)
+## [mongo](https://github.com/grandhappy/springboot/wiki/Mongo)
